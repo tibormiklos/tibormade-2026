@@ -1,6 +1,6 @@
 # tibormade-2026 — Context
 
-Personal portfolio site (tibormade.com). Next.js 15 static export (`output: 'export'`, `trailingSlash: true`), deployed by copying `out/` to the IONOS webspace via Transmit.
+Personal portfolio site (tibormade.com). Next.js 15 static export (`output: 'export'`, `trailingSlash: true`), hosted on Vercel (project `tibormade/tibormade-2026`). Every push to `main` deploys to tibormade.com; branches get preview URLs. DNS stays at IONOS: `A @ 216.150.1.1`, `CNAME www` to Vercel (www redirects to the apex). Mail records (Google Workspace) are untouched.
 
 ## Shape (redesign-list branch, Nov 2026)
 - One long list of projects on a cream background (#fff6d8), modelled on the MUDE Lisbon newsletter. Bio is the first item. Every item is a closed drawer.
