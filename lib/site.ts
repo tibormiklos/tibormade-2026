@@ -13,7 +13,6 @@ export const site = {
     'https://tibor.bandcamp.com/',
     'https://music.apple.com/gb/artist/tibor/6846418913',
     'https://open.spotify.com/artist/6SvW8OZLk8UDraQD5FNOOP',
-    'https://tidal.com/artist/8756454',
   ],
 }
 

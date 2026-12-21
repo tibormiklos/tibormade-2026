@@ -14,8 +14,6 @@ links:
     href: https://music.apple.com/gb/artist/tibor/6846418913
   - label: Spotify
     href: https://open.spotify.com/artist/6SvW8OZLk8UDraQD5FNOOP
-  - label: Tidal
-    href: https://tidal.com/artist/8756454
   - label: Email
     href: mailto:tibor@tibormade.com
 ---

@@ -105,7 +105,6 @@ take new steps and find new expressions.
 - Bandcamp: https://tibor.bandcamp.com/
 - Apple Music: https://music.apple.com/gb/artist/tibor/6846418913
 - Spotify: https://open.spotify.com/artist/6SvW8OZLk8UDraQD5FNOOP
-- Tidal: https://tidal.com/artist/8756454
 - Instagram: https://www.instagram.com/tibormade/
 
 ## Contact
