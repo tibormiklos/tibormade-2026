@@ -9,7 +9,7 @@ links:
   - label: Apple Music
     href: https://music.apple.com/gb/album/boxes-live/6846745140
   - label: Spotify
-    href:
+    href: https://open.spotify.com/album/5o1g6NYtghSwDKNRlz67qg
   - label: Bandcamp
     href: https://tibor.bandcamp.com/album/boxes-live
 ---

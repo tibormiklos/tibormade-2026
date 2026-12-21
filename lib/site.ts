@@ -11,7 +11,8 @@ export const site = {
   profiles: [
     'https://www.instagram.com/tibormade/',
     'https://tibor.bandcamp.com/',
-    'https://soundcloud.com/tbrmd/',
+    'https://music.apple.com/gb/artist/tibor/6846418913',
+    'https://open.spotify.com/artist/6SvW8OZLk8UDraQD5FNOOP',
   ],
 }
 

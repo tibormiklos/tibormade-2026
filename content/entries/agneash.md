@@ -13,7 +13,7 @@ links:
   - label: Apple Music
     href: https://music.apple.com/gb/album/agneash/6846730525
   - label: Spotify
-    href:
+    href: https://open.spotify.com/album/1eqqepEqCHWie1OJ3R0Yai
   - label: Bandcamp
     href: https://tibor.bandcamp.com/album/agneash
 ---
