@@ -11,7 +11,7 @@ images:
     alt: A hymn board and embroidered sampler on the chapel wall
 links:
   - label: Apple Music
-    href:
+    href: https://music.apple.com/gb/album/agneash/6846730525
   - label: Spotify
     href:
   - label: Bandcamp

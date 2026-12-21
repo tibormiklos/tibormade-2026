@@ -7,7 +7,7 @@ images:
     alt: Boxes (Live) — cover
 links:
   - label: Apple Music
-    href:
+    href: https://music.apple.com/gb/album/boxes-live/6846745140
   - label: Spotify
     href:
   - label: Bandcamp

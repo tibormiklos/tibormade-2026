@@ -17,9 +17,9 @@ images:
     alt: Binaural microphones on a stone cross in the churchyard
 links:
   - label: Apple Music
-    href:
+    href: https://music.apple.com/gb/album/layers-organism-ii/6846465482
   - label: Spotify
-    href:
+    href: https://open.spotify.com/album/5VAyeTjZoDHnxEYdEOXHRO
   - label: Bandcamp
     href: https://tibor.bandcamp.com/album/layers-organism-ii
 ---
