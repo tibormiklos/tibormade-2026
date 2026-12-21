@@ -103,7 +103,9 @@ take new steps and find new expressions.
 
 - Site: https://tibormade.com
 - Bandcamp: https://tibor.bandcamp.com/
-- Soundcloud: https://soundcloud.com/tbrmd/
+- Apple Music: https://music.apple.com/gb/artist/tibor/6846418913
+- Spotify: https://open.spotify.com/artist/6SvW8OZLk8UDraQD5FNOOP
+- Tidal: https://tidal.com/artist/8756454
 - Instagram: https://www.instagram.com/tibormade/
 
 ## Contact

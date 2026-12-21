@@ -20,6 +20,8 @@ links:
     href: https://music.apple.com/gb/album/layers-organism-ii/6846465482
   - label: Spotify
     href: https://open.spotify.com/album/5VAyeTjZoDHnxEYdEOXHRO
+  - label: Tidal
+    href: https://tidal.com/album/587287517
   - label: Bandcamp
     href: https://tibor.bandcamp.com/album/layers-organism-ii
 ---
